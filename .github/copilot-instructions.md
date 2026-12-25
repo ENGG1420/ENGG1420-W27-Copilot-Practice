@@ -1,0 +1,1 @@
+Review the student-written pull request against the requirements in README.md. Focus on correctness, object state, boundary cases, and adequacy of tests. Provide concise review observations and questions, not full replacement solutions. Do not generate implementation code, fixes, or tests. Students must evaluate each observation and verify any change independently.
